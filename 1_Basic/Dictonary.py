@@ -1,0 +1,1 @@
+""" Dictanory is use to store the key and value form like HashMap  in Java"""

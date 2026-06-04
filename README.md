@@ -2,7 +2,11 @@
 
 This repository contains my Python learning journey, including:
 - Basics
-- OOP
+- Controll Flow
+- String
+- OOPs
+- Functions
+- Multithreading
 - File Handling
 - Projects
 - Data Structures
